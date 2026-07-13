@@ -1,0 +1,8 @@
+{
+  "id": "chronicle.outliner",
+  "name": "Outliner",
+  "description": "Synopsis, navigation, plot canvas, character sheets and notes — with a pop-out window.",
+  "version": "1.0.0",
+  "entry": "src/index.tsx",
+  "minAppVersion": "0.1.0"
+}
